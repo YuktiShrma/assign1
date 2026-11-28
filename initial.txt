@@ -1,6 +1,6 @@
 This is my initial Git file
 HELLO WORLD...
-existing line changed
+this is the line unstaged
 following the assign 1
 
 
