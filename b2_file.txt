@@ -1,3 +1,4 @@
 This is the b2 file
 Modified content from b3
 Another b2 file change
+New changes in b2_file
